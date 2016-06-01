@@ -1,6 +1,3 @@
-
-## EasyDeviceInfo
-
 📱 EasyDeviceInfo is an android library which makes getting device information, soooper easy 😄 
 
 + [Home](https://github.com/nisrulz/easydeviceinfo/wiki)
