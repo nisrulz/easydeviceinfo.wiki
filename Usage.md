@@ -1,4 +1,4 @@
-#Usage
+
 + Create an instance of ***EasyDeviceInfo*** class
 ```java
 EasyDeviceInfo easyDeviceInfo=new EasyDeviceInfo(context);
