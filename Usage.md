@@ -241,19 +241,19 @@ easyDeviceInfo.getAndroidAdId(MainActivity.this, new EasyDeviceInfo.AdIdentifier
   ```java
   switch (device_type) {
      case EasyDeviceInfo.DEVICE_TYPE_WATCH:
-       deviceDataMap.put("Device type", "watch");
+       System.out.println("watch");
        break;
      case EasyDeviceInfo.DEVICE_TYPE_PHONE:
-       deviceDataMap.put("Device type", "phone");
+       System.out.println("phone");
        break;
      case EasyDeviceInfo.DEVICE_TYPE_PHABLET:
-       deviceDataMap.put("Device type", "phablet");
+       System.out.println("phablet");
        break;
      case EasyDeviceInfo.DEVICE_TYPE_TABLET:
-       deviceDataMap.put("Device type", "tablet");
+       System.out.println("tablet");
        break;
      case EasyDeviceInfo.DEVICE_TYPE_TV:
-       deviceDataMap.put("Device type", "tv");
+       System.out.println("tv");
        break;
    }
   ```
