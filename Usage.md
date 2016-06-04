@@ -10,12 +10,12 @@ String value=easyDeviceInfo.functionName();
 
 |Value|functionName|returns
 |---|---|---|
-|Formatted Time (24Hr)|`getFormatedTime()`|String
+|Formatted Time (24Hr)|`getFormattedTime()`|String
 |Time (ms)|`getTime()`|long
 |Language|`getLanguage()`|String
 |Android ID|`getAndroidID()`|String
 |IMSI|`getIMSI()`|String
-|Pseudo ID|`getPsuedoUniqueID()`|String
+|Pseudo ID|`getPseudoUniqueID()`|String
 |Device Serial Number|`getSerial()`|String
 |SIM Serial Number|`getSIMSerial()`|String
 |Manufacturer|`getManufacturer()`|String
