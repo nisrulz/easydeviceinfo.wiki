@@ -13,6 +13,9 @@ Now each **Mods** houses a certain set of functions you can use to retrieve devi
 The list is as follows
 
 #### **EasyIdMod** 
+```java
+EasyDeviceInfo easyDeviceInfo = new EasyDeviceInfo(context);
+```
 |Value|functionName|returns
 |---|---|---|
 |PseudoID|`getPseudoUniqueID()`|String
@@ -68,7 +71,10 @@ easyIdMod.getAndroidAdId(MainActivity.this, new EasyIdMod.AdIdentifierCallback()
 });
 ```
 
-#### **EasyConfigMod** 
+#### **EasyConfigMod**
+```java
+EasyConfigMod easyConfigMod = new EasyConfigMod(context);
+```
 |Value|functionName|returns
 |---|---|---|
 |Is running on emulator|`isRunningOnEmulator()`|boolean
@@ -183,6 +189,9 @@ switch () {
   ```
 
 #### **EasyMemoryMod** 
+```java
+EasyMemoryMod easyMemoryMod = new EasyMemoryMod(context);
+```
 |Value|functionName|returns
 |---|---|---|
 |Total RAM(Mb)|`getTotalRAM()`|long
@@ -192,6 +201,9 @@ switch () {
 |Total External Memory(Mb)|`getTotalExternalMemorySize()`|long
 
 #### **EasyAppMod** 
+```java
+EasyAppMod easyAppMod = new EasyAppMod(context);
+```
 |Value|functionName|returns
 |---|---|---|
 |Activity Name|`getActivityName()`|String
@@ -202,6 +214,9 @@ switch () {
 |App Version Code|`getAppVersionCode()`|String
 
 #### **EasyBatteryMod** 
+```java
+EasyBatteryMod easyBatteryMod = new EasyBatteryMod(context);
+```
 |Value|functionName|returns
 |---|---|---|
 |Battery Percentage (%)|`getBatteryPercentage()`|int
@@ -274,9 +289,12 @@ Functions which return multiple results
 
 
 #### **EasyBluetoothMod** 
+```java
+EasyBluetoothMod easyBluetoothMod = new EasyBluetoothMod(context);
+```
 + To get Bluetooth MAC Address
   ```java
-  EasyBluetoothMod easyBluetoothMod = new EasyBluetoothMod(context);
+ 
   String bluetooth_mac = easyBluetoothMod.getBluetoothMAC();
   ```
 
@@ -287,6 +305,9 @@ Functions which return multiple results
   ```
 
 #### **EasyCpuMod** 
+```java
+ EasyCpuMod easyCpuMod = new EasyCpuMod();
+```
 |Value|functionName|returns
 |---|---|---|
 |Supported ABIS|`getStringSupportedABIS()`|String
@@ -327,6 +348,9 @@ String supported64ABI=support64ABI.toString();
 
 
 #### **EasyDeviceMod** 
+```java
+ EasyDeviceMod easyDeviceMod = new EasyDeviceMod(context);
+```
 |Value|functionName|returns
 |---|---|---|
 |Screen Display ID|`getScreenDisplayID()`|String
@@ -358,7 +382,7 @@ Functions which return multiple results
 
 + To get device type
   ```java
-  int device_type =easyDeviceMod.getDeviceType(activity);
+  int device_type = easyDeviceMod.getDeviceType(activity);
   ```
   
   Then match it against the constants provided
@@ -392,7 +416,7 @@ Functions which return multiple results
 
 + To get phone type
   ```java
-  int phone_type =easyDeviceMod.getPhoneType();
+  int phone_type = easyDeviceMod.getPhoneType();
   ```
   
   Then match it against the constants provided
@@ -421,7 +445,7 @@ Functions which return multiple results
 
 + To get device orientation
   ```java
-  int device_orientation =easyDeviceMod.getOrientation(activity)
+  int device_orientation = easyDeviceMod.getOrientation(activity)
   ```
   
   Then match it against the constants provided
@@ -449,6 +473,9 @@ Functions which return multiple results
     + `EasyDeviceMod.ORIENTATION_UNKNOWN`
     
 #### **EasyDisplayMod** 
+```java
+ EasyDisplayMod easyDisplayMod = new EasyDisplayMod(context);
+```
 |Value|functionName|returns
 |---|---|---|
 |Display Resolution|`getResolution()`|String
@@ -469,10 +496,12 @@ EasySimMod easySimMod = new EasySimMod(context);
 
 
 #### **EasyLocationMod** 
+```java
+ EasyLocationMod easyLocationMod = new EasyLocationMod(context);
+```
 + To get Latitude-Longitude (Geo)
   ```java
   //Get Lat-Long
-  EasyLocationMod easyLocationMod = new EasyLocationMod(context);
   double[] l = easyLocationMod.getLatLong();
   String lat = String.valueOf(l[0]);
   String lon = String.valueOf(l[1]);
@@ -482,3 +511,11 @@ EasySimMod easySimMod = new EasySimMod(context);
   ```xml
   <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
   ```
+
+#### **EasyDeviceInfo** 
+```java
+EasyDeviceInfo easyDeviceInfo = new EasyDeviceInfo(context);
+```
+|Value|functionName|returns
+|---|---|---|
+|Library version|`getLibraryVersion()`|String
