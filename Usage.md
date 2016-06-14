@@ -14,7 +14,7 @@ The list is as follows
 
 #### **EasyIdMod** 
 ```java
-EasyDeviceInfo easyDeviceInfo = new EasyDeviceInfo(context);
+EasyIdMod easyIdMod = new EasyIdMod(context);
 ```
 |Value|functionName|returns
 |---|---|---|
