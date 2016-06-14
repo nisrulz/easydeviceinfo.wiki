@@ -61,15 +61,15 @@ More Functions
   <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
   ```
 + To get Advertiser's ID
-```java
-//Get Android Advertiser ID
-easyIdMod.getAndroidAdId(MainActivity.this, new EasyIdMod.AdIdentifierCallback() {
-    @Override
-    public void onSuccess(String adIdentifier, boolean adDonotTrack) {
+  ```java
+  //Get Android Advertiser ID
+  easyIdMod.getAndroidAdId(MainActivity.this, new EasyIdMod.AdIdentifierCallback() {
+     @Override
+     public void onSuccess(String adIdentifier, boolean adDonotTrack) {
         // Do something with the advertiser's ID
-    }
-});
-```
+     }
+   });
+  ```
 
 #### **EasyConfigMod**
 ```java
