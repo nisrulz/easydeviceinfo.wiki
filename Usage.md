@@ -1,5 +1,5 @@
 
-Create an instance of  **\*Mod** class, i.e `EasyConfigMod`
+Create an instance of  **Easy\*Mod** class, i.e `EasyConfigMod`
 ```java
 EasyConfigMod easyConfigMod = new EasyConfigMod(context);
 ```
