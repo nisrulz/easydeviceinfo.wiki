@@ -223,7 +223,7 @@ EasyBatteryMod easyBatteryMod = new EasyBatteryMod(context);
 |Battery Percentage (%)|`getBatteryPercentage()`|int
 |Is Device Charging|`isDeviceCharging()`|boolean
 |Technology used by battery|`getBatteryTechnology()`|String
-|Temprature (Deg Celsius)|`getBatteryTemprature()`|float
+|Temperature (Deg Celsius)|`getBatteryTemperature()`|float
 |Voltage (mV)|`getBatteryVoltage()`|int
 |Is battery present|`isBatteryPresent()`|boolean
 
