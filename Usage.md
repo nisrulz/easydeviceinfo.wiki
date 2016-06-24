@@ -507,8 +507,12 @@ EasySimMod easySimMod = new EasySimMod(context);
   String lat = String.valueOf(l[0]);
   String lon = String.valueOf(l[1]);
   ```
-  + Include the required permission in your AndroidManifest.xml
+  + Include the one of the required permission in your AndroidManifest.xml
 
+  ```xml
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+  ```
+  Or
   ```xml
   <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
   ```
