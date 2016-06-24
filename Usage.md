@@ -354,6 +354,7 @@ String supported64ABI=support64ABI.toString();
 ```
 |Value|functionName|returns
 |---|---|---|
+|IMEI|`getIMEI()`|String
 |Screen Display ID|`getScreenDisplayID()`|String
 |Build Version Codename|`getBuildVersionCodename()`|String
 |Build Version Incremental|`getBuildVersionIncremental()`|String
