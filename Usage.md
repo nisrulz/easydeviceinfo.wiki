@@ -518,6 +518,17 @@ EasySimMod easySimMod = new EasySimMod(context);
   <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
   ```
 
+
+#### **EasyNfcMod** 
+```java
+EasyNfcMod easyNfcMod = new EasyNfcMod(context);
+```
+|Value|functionName|returns
+|---|---|---|
+|Is NFC present|`isNfcPresent()`|boolean
+|Is NFC enabled|`isNfcEnabled()`|boolean
+
+
 #### **EasyDeviceInfo** 
 ```java
 EasyDeviceInfo easyDeviceInfo = new EasyDeviceInfo(context);
