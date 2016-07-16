@@ -1,5 +1,5 @@
 
-Create an instance of  **Easy\*Mod** class, i.e `EasyConfigMod`
+Create an instance of one of the Mods ( **Easy\*Mod** class ), i.e `EasyConfigMod`
 ```java
 EasyConfigMod easyConfigMod = new EasyConfigMod(context);
 ```
@@ -8,7 +8,7 @@ Next call an available function on the ***easyConfigMod*** instance such as
 String time_in_ms= String.valueOf(easyConfigMod.getTime());
 ```
 
-Now each **Mods** houses a certain set of functions you can use to retrieve device information. 
+Now each **Mods** has a certain set of functions you can call on them to retrieve device information.
 
 The list is as follows
 
