@@ -193,13 +193,22 @@ switch () {
 ```java
 EasyMemoryMod easyMemoryMod = new EasyMemoryMod(context);
 ```
+|Value|functionName|returns(bytes)
+|---|---|---|
+|Total RAM|`getTotalRAM()`|long
+|Available Internal Memory|`getAvailableInternalMemorySize()`|long
+|Available External Memory|`getAvailableExternalMemorySize()`|long
+|Total Internal Memory|`getTotalInternalMemorySize()`|long
+|Total External Memory|`getTotalExternalMemorySize()`|long
+
+Util functions for conversions
+
 |Value|functionName|returns
 |---|---|---|
-|Total RAM(Mb)|`getTotalRAM()`|long
-|Available Internal Memory(Mb)|`getAvailableInternalMemorySize()`|long
-|Available External Memory(Mb)|`getAvailableExternalMemorySize()`|long
-|Total Internal Memory(Mb)|`getTotalInternalMemorySize()`|long
-|Total External Memory(Mb)|`getTotalExternalMemorySize()`|long
+|Convert to Kb|`convertToKb(long valInBytes)`|float
+|Convert to Mb|`convertToMb(long valInBytes)`|float
+|Convert to Gb|`convertToGb(long valInBytes)`|float
+|Convert to Tb|`convertToTb(long valInBytes)`|float
 
 #### **EasyAppMod** 
 ```java
@@ -213,6 +222,9 @@ EasyAppMod easyAppMod = new EasyAppMod(context);
 |App Name|`getAppName()`|String
 |App Version|`getAppVersion()`|String
 |App Version Code|`getAppVersionCode()`|String
+|Is Permission Granted|`isPermissionGranted(String permission)`|boolean
+
+
 
 #### **EasyBatteryMod** 
 ```java
@@ -495,6 +507,9 @@ EasySimMod easySimMod = new EasySimMod(context);
 |SIM Serial Number|`getSIMSerial()`|String
 |Country|`getCountry()`|String
 |Carrier|`getCarrier()`|String
+|SIM Locked|`isSimNetworkLocked()`|boolean
+
+
 
 
 #### **EasyLocationMod** 
@@ -531,8 +546,16 @@ EasyNfcMod easyNfcMod = new EasyNfcMod(context);
 
 #### **EasyDeviceInfo** 
 ```java
-EasyDeviceInfo easyDeviceInfo = new EasyDeviceInfo(context);
+EasyDeviceInfo easyDeviceInfo = new EasyDeviceInfo();
 ```
 |Value|functionName|returns
 |---|---|---|
 |Library version|`getLibraryVersion()`|String
+
+To modify the value that is returned when a function cannot get the value from device, simply init `EasyDeviceInfo` with the new value before using any **Easy\*Mod**
+```java
+EasyDeviceInfo easyDeviceInfo = new EasyDeviceInfo("na");
+```
+this will make the functions return `na` when the value is not found or an error is encountered.
+
+By default if you don't use this, the value returned is `unknown`.
