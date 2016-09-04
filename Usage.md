@@ -109,7 +109,9 @@ EasyConfigMod easyConfigMod = new EasyConfigMod(context);
 |Formatted Time (24Hr)|`getFormattedTime()`|String
 |Up Time (ms)|`getUpTime()`|long
 |Formatted Up Time (24Hr)|`getFormattedUpTime()`|String
-
+|Get Current Date|`getCurrentDate()`|Date
+|Get Formatted Date|`getFormattedDate()`|String
+|Has SD Card|`hasSdCard()`|boolean
 
 Functions which return multiple results
 
@@ -248,6 +250,7 @@ EasyAppMod easyAppMod = new EasyAppMod(context);
 |App Name|`getAppName()`|String
 |App Version|`getAppVersion()`|String
 |App Version Code|`getAppVersionCode()`|String
+|Is App with Packagename Installed|`isAppInstalled(String packageName)`|boolean
 |Is Permission Granted|`isPermissionGranted(String permission)`|boolean
 
 
