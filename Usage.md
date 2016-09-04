@@ -1,5 +1,29 @@
+The Mods are split in different library as below
++  `easydeviceinfo`
+    - Main library which transitively includes both `easydeviceinfo-ads` and `easydeviceinfo-base`.
 
-Create an instance of one of the Mods ( **Easy\*Mod** class ), i.e `EasyConfigMod`
++ `easydeviceinfo-ads`
+    -  EasyDeviceInfo Ads, which facilitates information regarding ads. Has a dependency on `google-play-services-ads`.
+    -  **Supported Mods**
+       + [EasyAdsMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easyadsmod)
++ `easydeviceinfo-base`
+    -  EasyDeviceInfo Base, which facilitates information regarding the device.
+    -  **Supported Mods**
+      + [EasyAppMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easyappmod)
+      + [EasyBatteryMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easybatterymod)
+      + [EasyBluetoothMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easybluetoothmod)
+      + [EasyConfigMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easyconfigmod)
+      + [EasyCpuMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easycpumod)
+      + [EasyDeviceMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easydevicemod)
+      + [EasyDisplayMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easydisplaymod)
+      + [EasyIdMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easyidmod)
+      + [EasyLocationMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easylocationmod)
+      + [EasyMemoryMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easymemorymod)
+      + [EasyNetworkMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easynetworkmod)
+      + [EasyNfcMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easynfcmod)
+      + [EasySimMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easysimmod)
+
+Now, Create an instance of one of the Mods ( **Easy\*Mod** class ), i.e `EasyConfigMod`
 ```java
 EasyConfigMod easyConfigMod = new EasyConfigMod(context);
 ```
@@ -11,6 +35,19 @@ String time_in_ms= String.valueOf(easyConfigMod.getTime());
 Now each **Mods** has a certain set of functions you can call on them to retrieve device information.
 
 The list is as follows
+
+#### **EasyAdsMod** 
+To get Advertiser's ID
+
+```java
+//Get Android Advertiser ID
+easyIdMod.getAndroidAdId(MainActivity.this, new EasyIdMod.AdIdentifierCallback() {
+    @Override
+    public void onSuccess(String adIdentifier, boolean adDonotTrack) {
+        // Do something with the advertiser's ID
+    }
+});
+```
 
 #### **EasyIdMod** 
 ```java
@@ -60,17 +97,6 @@ More Functions
   ```xml
   <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
   ```
-  
-+ To get Advertiser's ID
-   ```java
-	   //Get Android Advertiser ID
-	   easyIdMod.getAndroidAdId(MainActivity.this, new EasyIdMod.AdIdentifierCallback() {
-	     @Override
-	     public void onSuccess(String adIdentifier, boolean adDonotTrack) {
-	        // Do something with the advertiser's ID
-	     }
-	});
-   ```
 
 #### **EasyConfigMod**
 ```java
