@@ -1,4 +1,4 @@
-The Mods are split in different library as below
+The Mods are available through different library as below
 +  `easydeviceinfo`
     - Main library which transitively includes both `easydeviceinfo-ads` and `easydeviceinfo-base`.
 
