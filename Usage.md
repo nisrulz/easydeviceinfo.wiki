@@ -32,6 +32,24 @@ Next call an available function on the ***easyConfigMod*** instance such as
 String time_in_ms= String.valueOf(easyConfigMod.getTime());
 ```
 
+#### There is some Android Studio support available for you to code faster when using easydeviceinfo.
++ Include a required permission check
+  
+  ![PermissionCheck](https://github.com/nisrulz/easydeviceinfo/blob/develop/img/permissioncheck.gif)
+
++ Setup all constants returned in a switch statement.
+  
+  ![SetupSwitch](https://github.com/nisrulz/easydeviceinfo/blob/develop/img/usingintedefs.gif)
+  
+  This applies to all annotations bundled with easydeviceinfo. Checkout the wiki to see where these annotations can be applied.
+  + `@RingerMode`
+  + `@DeviceType`
+  + `@PhoneType`
+  + `@OrientationType`
+  + `@NetworkType`
+  + `@BatteryHealth`
+  + `@ChargingVia`
+
 Now each **Mods** has a certain set of functions you can call on them to retrieve device information.
 
 The list is as follows
