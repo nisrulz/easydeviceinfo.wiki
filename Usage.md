@@ -571,6 +571,8 @@ EasySimMod easySimMod = new EasySimMod(context);
 |Is MultiSim|`isMultiSim()`|boolean
 |Get number of active SIM|`getNumberOfActiveSim()`|int
 
+> NOTE : Multi SIM info works for devices running API 21 and above i.e Lollipop +
+
 [Check the sample app for working example](https://github.com/nisrulz/easydeviceinfo/blob/master/app/src/main/java/github/nisrulz/projecteasydeviceinfo/MainActivity.java#L137-L168)
 
 #### **EasyLocationMod** 
