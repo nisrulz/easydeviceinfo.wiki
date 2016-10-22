@@ -117,14 +117,13 @@ Functions which return multiple results
 
 + Device Ringer Mode
   ```java
-  int ringer_mode =easyConfigMod.getDeviceRingerMode();
+   @RingerMode 
+   int ringermode = easyConfigMod.getDeviceRingerMode();
   ```
   
  Then match it against the constants provided
   
   ```java
- @RingerMode 
- int ringermode = easyConfigMod.getDeviceRingerMode();
  switch (ringermode) {
       case RingerMode.NORMAL:
         System.out.println("Ringer mode : Normal");
