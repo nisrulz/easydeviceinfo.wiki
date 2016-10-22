@@ -608,16 +608,14 @@ EasyNfcMod easyNfcMod = new EasyNfcMod(context);
 
 
 #### **EasyDeviceInfo** 
-```java
-EasyDeviceInfo easyDeviceInfo = new EasyDeviceInfo();
-```
 |Value|functionName|returns
 |---|---|---|
-|Library version|`getLibraryVersion()`|String
+|Library version|`EasyDeviceInfo.getLibraryVersion()`|String
+|Enable Debugging|`EasyDeviceInfo.debug()`|void
 
 To modify the value that is returned when a function cannot get the value from device, simply init `EasyDeviceInfo` with the new value before using any **Easy\*Mod**
 ```java
-EasyDeviceInfo easyDeviceInfo = new EasyDeviceInfo("na");
+EasyDeviceInfo.setNotFoundVal("na");
 ```
 this will make the functions return `na` when the value is not found or an error is encountered.
 
