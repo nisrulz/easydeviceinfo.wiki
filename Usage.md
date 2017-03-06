@@ -22,6 +22,8 @@ The Mods are available through different library as below
       + [EasyNetworkMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easynetworkmod)
       + [EasyNfcMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easynfcmod)
       + [EasySimMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easysimmod)
+      + [EasySensorMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easysensormod)
+      + [EasyFingerprintMod](https://github.com/nisrulz/easydeviceinfo/wiki/Usage#easyfingerprintmod)
 
 Now, Create an instance of one of the Mods ( **Easy\*Mod** class ), i.e `EasyConfigMod`
 ```java
@@ -116,6 +118,35 @@ More Functions
   <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
   ```
 
+#### **EasySensorMod**
+```java
+EasySensorMod easySensorMod = new EasySensorMod(context);
+
+// Get list of sensors installed in the device
+List<Sensor> list = easySensorMod.getAllSensors();
+```
+
+Each Sensor element in the list has the following functions
+
+|Value|functionName|returns
+|---|---|---|
+|Vendor|`getVendor()`|String
+|Version|`getVersion()`|String
+|Power|`getPower()`|String
+|Resolution|`getResolution()`|String
+|Max Range|`getMaximumRange()`|String
+|Name|`getName()`|String
+
+#### **EasyFingerprintMod**
+```java
+EasyFingerprintMod easyFingerprintMod = new EasyFingerprintMod(context);
+```
+
+|Value|functionName|returns
+|---|---|---|
+|Is Fingerprint Sensor present|`isFingerprintSensorPresent()`|boolean
+|Are fingerprints enrolled|`areFingerprintsEnrolled()`|boolean
+
 #### **EasyConfigMod**
 ```java
 EasyConfigMod easyConfigMod = new EasyConfigMod(context);
@@ -174,6 +205,9 @@ EasyNetworkMod easyNetworkMod = new EasyNetworkMod(context);
 |WiFi State|`isWifiEnabled()`|boolean
 |IPv4 Address|`getIPv4Address()`|String
 |IPv6 Address|`getIPv6Address()`|String
+|WiFi SSID|`getWifiSSID()`|String
+|Wifi Link Speed|`getWifiLinkSpeed()`|String
+|WiFi BSSID|`getWifiBSSID()`|String
 
 
 + To get WiFi MAC Address
