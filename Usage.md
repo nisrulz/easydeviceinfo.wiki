@@ -76,7 +76,7 @@ EasyIdMod easyIdMod = new EasyIdMod(context);
 |Value|functionName|returns
 |---|---|---|
 |PseudoID|`getPseudoUniqueID()`|String
-|Android ID|`getAndroidID()`|String
+|Android ID `(DEPRECATED as of v26.0.0)`|`getAndroidID()`|String
 
 More Functions
 
@@ -97,7 +97,9 @@ More Functions
   <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
   ```
 
-+ To get Email IDs
++ > DEPRECATED as of `v26.0.0` 
+
+  To get Email IDs
   ```java
   //Get Google Email ID
   String[] emailIds = easyIdMod.getAccounts();
@@ -392,7 +394,9 @@ Functions which return multiple results
 ```java
 EasyBluetoothMod easyBluetoothMod = new EasyBluetoothMod(context);
 ```
-+ To get Bluetooth MAC Address
++ > DEPRECATED as of `v26.0.0`
+
+  To get Bluetooth MAC Address
   ```java
  
   String bluetooth_mac = easyBluetoothMod.getBluetoothMAC();
@@ -453,7 +457,7 @@ String supported64ABI=support64ABI.toString();
 ```
 |Value|functionName|returns
 |---|---|---|
-|IMEI|`getIMEI()`|String
+|IMEI `(DEPRECATED as of v26.0.0)`|`getIMEI()`|String
 |Screen Display ID|`getScreenDisplayID()`|String
 |Build Version Codename|`getBuildVersionCodename()`|String
 |Build Version Incremental|`getBuildVersionIncremental()`|String
