@@ -83,7 +83,7 @@ More Functions
 + To get User-Agent, call it from the UI thread **ONLY**
 
   ```java
-    String ua = easyDeviceMod.getUA()
+    String ua = easyIdMod.getUA()
   ```
   
 + To get GSF ID
